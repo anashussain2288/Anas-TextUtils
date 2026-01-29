@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Anas-TextUtils/static/css/main.dc4d6ff2.css",
+    "main.js": "/Anas-TextUtils/static/js/main.7db40ca4.js",
+    "static/js/453.0547c99f.chunk.js": "/Anas-TextUtils/static/js/453.0547c99f.chunk.js",
+    "index.html": "/Anas-TextUtils/index.html",
+    "main.dc4d6ff2.css.map": "/Anas-TextUtils/static/css/main.dc4d6ff2.css.map",
+    "main.7db40ca4.js.map": "/Anas-TextUtils/static/js/main.7db40ca4.js.map",
+    "453.0547c99f.chunk.js.map": "/Anas-TextUtils/static/js/453.0547c99f.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.dc4d6ff2.css",
+    "static/js/main.7db40ca4.js"
+  ]
+}
